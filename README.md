@@ -1,10 +1,17 @@
 # Magento 2 Log Viewer
 
+<p>
+<a href="https://packagist.org/packages/mageprince/module-log-viewer"><img src="https://img.shields.io/packagist/v/mageprince/module-log-viewer?style=for-the-badge&logo=packagist&logoColor=F28D1A&label=packagist&color=2F7FC1" alt="Latest Stable Version"></a>
+<a href="https://packagist.org/packages/mageprince/module-log-viewer/stats"><img src="https://img.shields.io/packagist/dt/mageprince/module-log-viewer?style=for-the-badge&logo=packagist&logoColor=white&label=downloads&color=D4B53A" alt="Total Downloads"></a>
+<a href="https://packagist.org/packages/mageprince/module-log-viewer/stats"><img src="https://img.shields.io/packagist/dm/mageprince/module-log-viewer?style=for-the-badge&label=monthly&color=D4B53A" alt="Monthly Downloads"></a>
+<a href="https://www.gnu.org/licenses/gpl-3.0"><img src="https://img.shields.io/badge/license-GPL--3.0-232F3E?style=for-the-badge" alt="License: GPL-3.0"></a>
+<a href="https://business.adobe.com/products/magento/magento-commerce.html"><img src="https://img.shields.io/badge/magento-2.4-6CB83A?style=for-the-badge" alt="Magento 2.4"></a>
+<a href="https://mage-os.org/"><img src="https://img.shields.io/badge/mage--os-compatible-F26322?style=for-the-badge" alt="Mage-OS compatible"></a>
+</p>
+
 Mageprince Log Viewer is a powerful admin utility that allows you to manage, monitor, and debug log files directly from the Magento Admin Panel — without needing to access the server or filesystem.
 
-# ✅ Compatibility
-
-<b>Magento Open Source:</b> 2.3.x - 2.4.x </br>
+<img src="https://github.com/mage-os.png?size=40" height="20" align="top" alt="Mage-OS"/> **Mage-OS compatible** – supports Mage-OS as well as Magento Open Source and Adobe Commerce.
 
 # ✨ Key Features
 
